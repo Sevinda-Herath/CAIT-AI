@@ -1,11 +1,21 @@
 # CAIT-AI
 
-1. Create the environment (named venv here)
-python -m venv venv
+## Setup (Windows)
 
+1. **Create the environment** (named `venv` here)
 
-2. Activate it
-venv\Scripts\activate.bat
+   ```
+   python -m venv venv
+   ```
 
-3. Install the requirements
-pip install -r requirements.txt
+2. **Activate it**
+
+   ```
+   venv\Scripts\activate.bat
+   ```
+
+3. **Install the requirements**
+
+   ```
+   pip install -r requirements.txt
+   ```
